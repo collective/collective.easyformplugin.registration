@@ -13,7 +13,7 @@ authors = [
     { name = "Andrea Cecchi", email = "andrea.cecchi85@gmail.com" },
 ]
 keywords = ["Python", "Plone"]
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 classifiers = [
     "Environment :: Web Environment",
     "Framework :: Plone",
