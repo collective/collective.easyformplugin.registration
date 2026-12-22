@@ -1,6 +1,6 @@
 # Changelog
 
-## 3.0.0 (unreleased)
+## 3.0.0 
 
 - Fix the "select all" checkbox in the "contact registrants" JavaScript by not
   trying to translate the "Select all" label. [thet]
